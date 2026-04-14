@@ -1,0 +1,8 @@
+pandas
+matplotlib
+plotly
+streamlit
+python-dotenv
+langgraph
+langchain-google-genai
+langchain-core
